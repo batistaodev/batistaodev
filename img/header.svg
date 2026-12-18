@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#12233f"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00c853"/>
+      <stop offset="1" stop-color="#69f0ae"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .up{opacity:0;animation:up .9s ease-out forwards}
+      .d1{animation-delay:.2s}.d2{animation-delay:.6s}.d3{animation-delay:1s}
+      @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      .dot{animation:pulse 2.4s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:.25}50%{opacity:.9}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <circle class="dot" cx="1080" cy="70" r="90" fill="#00c853" opacity=".25"/>
+  <circle class="dot" cx="1150" cy="250" r="60" fill="#229ED9" opacity=".2" style="animation-delay:1.2s"/>
+  <rect x="80" y="86" width="6" height="128" rx="3" fill="url(#g)"/>
+  <text class="t up d1" x="110" y="130" font-size="54" font-weight="800" fill="#ffffff">João · batistaodev</text>
+  <text class="t up d2" x="112" y="178" font-size="26" font-weight="600" fill="url(#g)">Fundador do Dino Play e do JB LOOP</text>
+  <text class="t up d3" x="112" y="218" font-size="21" fill="#9fb3c8">Apps de vídeo para TV, celular e computador · 18 plataformas</text>
+</svg>
