@@ -20,7 +20,7 @@ Crio e cuido de produtos de vídeo do começo ao fim: o app em cada loja, o serv
 - 🏪 Publicado na **Google Play, Amazon, Roku e Microsoft Store**
 - ⚙️ Apps nativos, web, API e servidores, tudo feito em casa
 - ☁️ Servidores com redundância, para o app não parar
-- 🇧🇷 Feito no Brasil
+- 📍 Feito no Brasil
 
 <br clear="right">
 
@@ -56,9 +56,9 @@ Crio e cuido de produtos de vídeo do começo ao fim: o app em cada loja, o serv
 
 Fotos, vídeos e ofertas tocando em loop nas telas da loja, todas controladas por um só painel na internet.
 
-- TVs ilimitadas por unidade
-- Troca de ofertas em segundos, de qualquer lugar
-- Teste grátis de 7 dias
+✅ TVs ilimitadas por unidade<br>
+⚡ Troca de ofertas em segundos, de qualquer lugar<br>
+🎁 Teste grátis de 7 dias
 
 <a href="https://jbloop.com.br"><img alt="Conhecer o JB LOOP" src="https://img.shields.io/badge/Conhecer%20o%20JB%20LOOP-e82535?style=for-the-badge"></a>
 
